@@ -1,7 +1,7 @@
 ---
 title: The Chapter with the Vanishing Ending
 description: A sharp completion drop before the final activity sends the team page by page through a recap whose weight hides the chapter’s destination.
-image: /stories/the-chapter-with-the-vanishing-ending/cover.png
+image: stories/the-chapter-with-the-vanishing-ending/cover.png
 og:image: /stories/the-chapter-with-the-vanishing-ending/cover.png
 twitter:image: /stories/the-chapter-with-the-vanishing-ending/cover.png
 social:

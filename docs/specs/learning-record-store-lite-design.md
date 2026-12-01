@@ -1,7 +1,7 @@
 ---
 title: Learning Record Store Lite — Design (v1)
 description: A serverless, browser-first LRS. Events accumulate in a local web-attached database (≤ 10 MB), are summarized at the producer, and are flushed to Amazon S3 (or a similar object store) at end of day. Book status is restored from the object store on any browser.
-image: ../img/cover.png
+image: img/cover.png
 status: draft
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: The School That Faded from the Map
 description: A quiet district dashboard leads the team past assumptions and into a classroom where unstable wireless access has hidden real learning.
-image: /stories/the-school-that-faded-from-the-map/cover.png
+image: stories/the-school-that-faded-from-the-map/cover.png
 og:image: /stories/the-school-that-faded-from-the-map/cover.png
 twitter:image: /stories/the-school-that-faded-from-the-map/cover.png
 social:

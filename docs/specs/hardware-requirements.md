@@ -1,7 +1,7 @@
 ---
 title: Hardware Requirements & Cost Estimate — 10k Statements/Sec
 description: Server and cloud-infrastructure sizing for the LRS at the specification's peak-sustained ingest target and at a lower-cost single-server tier, with component-by-component monthly cost estimates.
-image: ../img/cover.png
+image: img/cover.png
 status: scaffold
 ---
 

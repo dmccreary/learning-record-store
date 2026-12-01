@@ -1,7 +1,7 @@
 ---
 title: Shifting Gears - The Five Levels of AI in Learning
 description: A graphic-novel tour through the automatic transmission, cruise control, and self-driving cars, then the five levels of AI-powered textbooks they inspired.
-image: /stories/shifting-gears/cover.png
+image: stories/shifting-gears/cover.png
 og:image: /stories/shifting-gears/cover.png
 twitter:image: /stories/shifting-gears/cover.png
 social:

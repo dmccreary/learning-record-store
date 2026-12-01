@@ -1,7 +1,7 @@
 ---
 title: Learning Record Store Specification (v1)
 description: A detailed functional specification for a graph-database-backed Learning Record Store that ingests xAPI event streams from thousands of concurrent intelligent textbooks and delivers instructor and administrator analytics dashboards.
-image: ../img/cover.png
+image: img/cover.png
 status: scaffold
 ---
 

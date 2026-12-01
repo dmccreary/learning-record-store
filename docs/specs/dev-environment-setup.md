@@ -1,7 +1,7 @@
 ---
 title: Development Environment — Running the MVP Stack on a Larger Host
 description: How to provision and use a host with enough RAM and disk to run the LRS architecture-proof stack, why an 8 GB laptop is too small for the burst test, and the develop-against-remote workflow.
-image: ../img/cover.png
+image: img/cover.png
 status: scaffold
 ---
 

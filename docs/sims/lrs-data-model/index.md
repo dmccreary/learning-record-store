@@ -1,7 +1,7 @@
 ---
 title: LRS Graph Data Model Explorer
 description: Interactive vis-network diagram of the Learning Record Store graph data model. Click any node label or relationship to see its properties and enumerated metadata.
-image: /sims/lrs-data-model/lrs-data-model.png
+image: sims/lrs-data-model/lrs-data-model.png
 og:image: /sims/lrs-data-model/lrs-data-model.png
 twitter:image: /sims/lrs-data-model/lrs-data-model.png
 social:

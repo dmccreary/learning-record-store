@@ -1,5 +1,5 @@
 ---
-title: District Administrator: Access Control and System Configuration
+title: "District Administrator: Access Control and System Configuration"
 description: A practical tour of the User Access Management, Privacy and Compliance, Audit and Monitoring, and System Configuration UIs that govern who can touch a district's data and how the platform proves that access was appropriate.
 generated_by: claude skill chapter-content-generator
 date: 2026-07-17 14:34:20

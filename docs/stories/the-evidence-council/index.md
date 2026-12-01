@@ -1,7 +1,7 @@
 ---
 title: The Evidence Council
 description: At an end-of-term council, student, teacher, designer, and district views challenge one another until the team chooses three measurable improvements.
-image: /stories/the-evidence-council/cover.png
+image: stories/the-evidence-council/cover.png
 og:image: /stories/the-evidence-council/cover.png
 twitter:image: /stories/the-evidence-council/cover.png
 social:

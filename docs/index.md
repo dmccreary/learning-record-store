@@ -1,7 +1,7 @@
 ---
 title: Learning Record Store
 description: Follow an xAPI learning record from the experience that creates it through ingestion, storage, graph compression, and the decisions it supports.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 twitter:image: /img/cover.png
 hide:

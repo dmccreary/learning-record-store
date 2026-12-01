@@ -1,7 +1,7 @@
 ---
 title: The Question with Two Right Answers
 description: A student’s careful objection and an unusual item-analysis pattern expose an ambiguous quiz question before it can distort anyone’s record.
-image: /stories/the-question-with-two-right-answers/cover.png
+image: stories/the-question-with-two-right-answers/cover.png
 og:image: /stories/the-question-with-two-right-answers/cover.png
 twitter:image: /stories/the-question-with-two-right-answers/cover.png
 social:

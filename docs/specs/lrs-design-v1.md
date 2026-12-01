@@ -1,7 +1,7 @@
 ---
 title: Learning Record Store — Design & Deployment (v1)
 description: The technical design and Docker-based deployment plan that realizes the LRS v1 specification — technology selection, capacity model, component and data design, a single multi-role container image, a one-command docker compose stack, and the production topology.
-image: ../img/cover.png
+image: img/cover.png
 status: scaffold
 ---
 

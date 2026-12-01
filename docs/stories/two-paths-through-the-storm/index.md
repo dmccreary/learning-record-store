@@ -1,7 +1,7 @@
 ---
 title: Two Paths Through the Storm
 description: A graphic-novel story about testing two lesson sequences fairly, protecting learners, and turning a careful experiment into a better textbook path.
-image: /stories/two-paths-through-the-storm/cover.png
+image: stories/two-paths-through-the-storm/cover.png
 og:image: /stories/two-paths-through-the-storm/cover.png
 twitter:image: /stories/two-paths-through-the-storm/cover.png
 social:

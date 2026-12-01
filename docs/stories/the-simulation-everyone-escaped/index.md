@@ -1,7 +1,7 @@
 ---
 title: The Simulation Everyone Escaped
 description: A graphic-novel interface mystery in which repeated exits reveal that an almost invisible control—not difficult science—is blocking student progress.
-image: /stories/the-simulation-everyone-escaped/cover.png
+image: stories/the-simulation-everyone-escaped/cover.png
 og:image: /stories/the-simulation-everyone-escaped/cover.png
 twitter:image: /stories/the-simulation-everyone-escaped/cover.png
 social:

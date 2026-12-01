@@ -1,7 +1,7 @@
 ---
 title: Bouncing Ball
 description: An interactive MicroSim demonstrating motion and collision, and the reference emitter for the xAPI Start/Pause dwell pattern.
-image: /sims/bouncing-ball/bouncing-ball.png
+image: sims/bouncing-ball/bouncing-ball.png
 og:image: /sims/bouncing-ball/bouncing-ball.png
 twitter:image: /sims/bouncing-ball/bouncing-ball.png
 social:
@@ -60,7 +60,7 @@ This sim does **not** compute duration that way. It still emits exactly **one**
 | **Run shorter than 250 ms** | The Start/Pause `interacted` statements still fire (the clicks happened); the `experienced` statement does not. | A mis-click is not *dwell* evidence. Emitting it would put `PT0S` rows into `dwell_ms_total`. It is still evidence the control was touched, which is what `interacted` is for. |
 | **Speed slider moved** | An `interacted` statement, throttled by a deadband, tagged with its own concept `adjustable-speed`. | See the trade-off discussion in [Sine Wave](../sine-wave/index.md#architecture-trade-off-where-should-the-scoring-happen). The raw `input` event fires hundreds of times per drag; almost none of those values carry new information. |
 
-**Why this isn't the naive pattern after all.** Contract [§7](../../specs/xapi-producer-contract-v1.md#7-startpause-the-dwell-pattern)
+**Why this isn't the naive pattern after all.** Contract [§7](../../specs/xapi-producer-contract-v1.md#7-startpause-the-dwell-pattern-new-2026-07-16)
 rejects computing `result.duration` by pairing a `started` and a `paused` statement — that
 still holds, and nothing here does it. The `interacted` statements added for the Start and
 Pause presses carry no duration at all; they exist alongside the single `experienced`

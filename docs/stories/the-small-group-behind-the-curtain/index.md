@@ -1,7 +1,7 @@
 ---
 title: The Small Group Behind the Curtain
 description: A hidden district result leads the team to a privacy rule that preserves personal teaching support while preventing statistical identification.
-image: /stories/the-small-group-behind-the-curtain/cover.png
+image: stories/the-small-group-behind-the-curtain/cover.png
 og:image: /stories/the-small-group-behind-the-curtain/cover.png
 twitter:image: /stories/the-small-group-behind-the-curtain/cover.png
 social:

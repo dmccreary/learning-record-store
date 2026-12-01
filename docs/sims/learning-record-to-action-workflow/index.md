@@ -2,7 +2,7 @@
 title: From Learning Activity to Action
 description: Interactive workflow showing how learning activity becomes standardized evidence, analysis, and an actionable response.
 quality_score: 85
-image: /sims/learning-record-to-action-workflow/learning-record-to-action-workflow.png
+image: sims/learning-record-to-action-workflow/learning-record-to-action-workflow.png
 og:image: /sims/learning-record-to-action-workflow/learning-record-to-action-workflow.png
 twitter:image: /sims/learning-record-to-action-workflow/learning-record-to-action-workflow.png
 social:

@@ -154,9 +154,9 @@ her own experience, not a passive subject of a dashboard.
 ### Rowan — Learning-Record Guide
 
 Rowan's canonical source remains
-[`docs/img/mascot/character-sheet.md`](../img/mascot/character-sheet.md). The details
-below are the compact story prompt version; if they ever conflict, the canonical
-mascot sheet wins.
+`docs/img/mascot/character-sheet.md` (an internal scratch file excluded from the
+built site, not a live link). The details below are the compact story prompt
+version; if they ever conflict, the canonical mascot sheet wins.
 
 | Attribute | Canonical detail |
 |---|---|

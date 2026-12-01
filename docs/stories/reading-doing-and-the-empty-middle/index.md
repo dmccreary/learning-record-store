@@ -1,7 +1,7 @@
 ---
 title: Reading, Doing, and the Empty Middle
 description: Long reading time and weak quiz confidence reveal a chapter with no place to practice, prompting a redesign that measures meaningful activity instead of minutes.
-image: /stories/reading-doing-and-the-empty-middle/cover.png
+image: stories/reading-doing-and-the-empty-middle/cover.png
 og:image: /stories/reading-doing-and-the-empty-middle/cover.png
 twitter:image: /stories/reading-doing-and-the-empty-middle/cover.png
 social:

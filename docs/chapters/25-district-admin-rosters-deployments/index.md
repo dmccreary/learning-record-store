@@ -1,5 +1,5 @@
 ---
-title: District Administrator: Rosters, Deployments, and Registries
+title: "District Administrator: Rosters, Deployments, and Registries"
 description: A hands-on tour of the District Management UI, School/Course/Section UI, and Textbook Deployment UI — the three screens a district administrator uses to configure rosters, run enrollment, and bind textbook versions to classrooms.
 generated_by: claude skill chapter-content-generator
 date: 2026-07-17 14:25:54

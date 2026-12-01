@@ -1,7 +1,7 @@
 ---
 title: List of MicroSims for the Learning Record Store
 description: A catalog of all the interactive MicroSims used across the Learning Record Store intelligent textbook.
-image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
 og:image: /sims/index-screen-image.png
 hide:
     - toc

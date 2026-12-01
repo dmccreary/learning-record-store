@@ -1,7 +1,7 @@
 ---
 title: LRS-Lite — A Serverless Learning Record Store
 description: Analysis and implementation plan for LRS-Lite, a serverless Learning Record Store in which each student's compressed xAPI event stream lives in a 10 MB browser database, syncs across browsers and devices through Amazon S3, and drives personal progress dashboards and a mastery-colored learning graph — with no always-on server.
-image: ../img/cover.png
+image: img/cover.png
 ---
 
 # LRS-Lite: A Serverless Learning Record Store

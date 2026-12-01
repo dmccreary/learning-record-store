@@ -1,5 +1,5 @@
 ---
-title: The Producer Contract: Writing Conformant Statements
+title: "The Producer Contract: Writing Conformant Statements"
 description: What an intelligent textbook must do, field by field, to emit xAPI statements this Learning Record Store ingests correctly, from the canonical activity IRI through the fields a producer must never touch.
 generated_by: claude skill chapter-content-generator
 date: 2026-07-17 20:11:18

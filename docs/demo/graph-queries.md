@@ -1,7 +1,7 @@
 ---
 title: Live Graph Demo — Questions a Spreadsheet Cannot Answer
 description: A seven-query walkthrough of the seeded LRS graph in Neo4j Browser — 54 real intelligent textbooks, 15,362 concepts, 4,050 synthetic learners — from the learning graph to root-cause prerequisite analysis.
-image: ../img/cover.png
+image: img/cover.png
 status: draft
 ---
 

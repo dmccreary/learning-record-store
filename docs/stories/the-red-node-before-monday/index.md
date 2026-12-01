@@ -1,7 +1,7 @@
 ---
 title: The Red Node Before Monday
 description: A graphic-novel story about a student, teacher, designer, and district leader who trace one mastery warning upstream and turn it into useful support.
-image: /stories/the-red-node-before-monday/cover.png
+image: stories/the-red-node-before-monday/cover.png
 og:image: /stories/the-red-node-before-monday/cover.png
 twitter:image: /stories/the-red-node-before-monday/cover.png
 social:

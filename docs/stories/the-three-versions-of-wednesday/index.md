@@ -1,7 +1,7 @@
 ---
 title: The Three Versions of Wednesday
 description: Conflicting classroom reports become understandable when the team discovers that three schools are using three different releases of the same lesson.
-image: /stories/the-three-versions-of-wednesday/cover.png
+image: stories/the-three-versions-of-wednesday/cover.png
 og:image: /stories/the-three-versions-of-wednesday/cover.png
 twitter:image: /stories/the-three-versions-of-wednesday/cover.png
 social:

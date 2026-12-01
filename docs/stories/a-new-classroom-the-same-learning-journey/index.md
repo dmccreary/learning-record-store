@@ -1,7 +1,7 @@
 ---
 title: A New Classroom, the Same Learning Journey
 description: A mid-semester transfer tests whether a district learning record can preserve momentum without replacing a new teacher’s conversation with the learner.
-image: /stories/a-new-classroom-the-same-learning-journey/cover.png
+image: stories/a-new-classroom-the-same-learning-journey/cover.png
 og:image: /stories/a-new-classroom-the-same-learning-journey/cover.png
 twitter:image: /stories/a-new-classroom-the-same-learning-journey/cover.png
 social:

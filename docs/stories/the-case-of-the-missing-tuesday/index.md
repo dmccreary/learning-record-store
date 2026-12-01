@@ -1,7 +1,7 @@
 ---
 title: The Case of the Missing Tuesday
 description: An empty dashboard day conflicts with a lively classroom memory, sending the team through a recoverable learning-record pipeline before anyone acts.
-image: /stories/the-case-of-the-missing-tuesday/cover.png
+image: stories/the-case-of-the-missing-tuesday/cover.png
 og:image: /stories/the-case-of-the-missing-tuesday/cover.png
 twitter:image: /stories/the-case-of-the-missing-tuesday/cover.png
 social:
